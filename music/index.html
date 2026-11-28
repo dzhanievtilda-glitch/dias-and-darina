@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru" data-track="alternate">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070707">
+  <meta name="description" content="Свадебное приглашение Dias &amp; Darina. 23 января 2027 года, 16:00, Event Hall Le Dome, Алматы.">
+  <title>Dias &amp; Darina — 23 января 2027</title>
+  <link rel="icon" href="../assets/wedding-day.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/salon.jpg" as="image" fetchpriority="high">
+  <script>
+    if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      try {
+        if (!sessionStorage.getItem('dias-darina-visited')) {
+          document.documentElement.dataset.intro = '';
+          sessionStorage.setItem('dias-darina-visited', '1');
+        }
+      } catch {
+        document.documentElement.dataset.intro = '';
+      }
+    }
+  </script>
+  <link rel="preload" href="../assets/geist-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+  <script type="module" src="../scripts/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#venue">Перейти к информации о свадьбе</a>
+
+  <main id="invitation">
+    <header class="hero" id="top">
+      <div class="hero-photo" aria-hidden="true">
+        <img src="../assets/salon.jpg" alt="" width="1440" height="950" fetchpriority="high" decoding="async">
+      </div>
+      <nav class="hero-nav layout" aria-label="Разделы приглашения">
+        <a class="hero-link" href="#venue">Место</a>
+        <a class="hero-brand" href="#top" aria-label="В начало приглашения">
+          <img src="../assets/wedding-day.svg" alt="" width="205" height="48">
+        </a>
+        <a class="hero-link" href="#format">Формат</a>
+      </nav>
+      <div class="hero-copy layout">
+        <h1 class="hero-title">
+          <span class="sr-only">Dias &amp; Darina</span>
+          <img src="../assets/dias-and-darina.svg" alt="" width="1324" height="194" fetchpriority="high">
+        </h1>
+        <p class="hero-intro">
+          <span>Дорогой гость,</span>
+          <span>Приглашаем разделить вместе с нами важный для нас день.</span>
+          <span>Будем очень рады видеть тебя среди самых близких и дорогих нам людей</span>
+        </p>
+      </div>
+    </header>
+
+    <section class="venue layout split-grid" id="venue" aria-labelledby="venue-title">
+      <div class="venue-info">
+        <h2 class="section-title" id="venue-title" data-reveal>О событии</h2>
+        <div class="venue-facts">
+          <div class="fact-row" data-reveal>
+            <dl class="fact">
+              <dt>Место проведения</dt>
+              <dd class="display">Event Hall "Le Dome"</dd>
+            </dl>
+          </div>
+          <div class="fact-row" data-reveal>
+            <dl class="fact">
+              <dt>Адрес</dt>
+              <dd class="display">Алматы, Медеуский район,<br>Проспект Достык, 132Б</dd>
+            </dl>
+            <a class="fact-action" href="https://2gis.kz/almaty/search/Event%20Hall%20Le%20Dome%2C%20%D0%94%D0%BE%D1%81%D1%82%D1%8B%D0%BA%20132%D0%91" target="_blank" rel="noopener noreferrer">
+              <img src="../assets/map.svg" alt="" width="36" height="36" loading="lazy" decoding="async">
+              <span>Перейти<br>в 2ГИС</span>
+            </a>
+          </div>
+          <div class="fact-row fact-row--date" data-reveal>
+            <dl class="fact">
+              <dt>Дата</dt>
+              <dd class="display"><time datetime="2027-01-23">23.01.27</time></dd>
+            </dl>
+            <span class="fact-action" aria-hidden="true">
+              <img src="../assets/calendar.svg" alt="" width="36" height="36" loading="lazy" decoding="async">
+            </span>
+          </div>
+          <div class="fact-row fact-row--time" data-reveal>
+            <dl class="fact">
+              <dt>Начало</dt>
+              <dd class="display"><time id="event-start" datetime="2027-01-23T16:00:00+05:00">16:00</time></dd>
+            </dl>
+            <dl class="fact countdown" hidden>
+              <dt>Осталось</dt>
+              <dd class="display" id="countdown" role="timer" aria-live="off">
+                <span class="countdown-value"></span>
+                <span class="countdown-units" aria-hidden="true">Дни, часы, минуты</span>
+              </dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <figure class="venue-photo" data-reveal="photo">
+        <img src="../assets/venue.jpg" alt="Сервированные столы в банкетном зале Le Dome" width="720" height="761" loading="lazy" decoding="async">
+      </figure>
+    </section>
+
+    <section class="format layout" id="format" aria-labelledby="format-title">
+      <div class="format-intro" data-reveal>
+        <h2 class="section-title" id="format-title">Формат торжества</h2>
+        <p>Мы хотим, чтобы в этот особенный день каждый из вас смог по-настоящему отдохнуть, насладиться атмосферой праздника и разделить с нами счастливые моменты. Поэтому просим учесть несколько наших пожеланий.</p>
+      </div>
+      <div class="format-cards">
+        <article class="format-card" data-reveal>
+          <h3 class="display">Без детей</h3>
+          <p>Мы хотим, чтобы каждый мог спокойно отдохнуть и насладиться вечером, поэтому решили провести праздник без детей</p>
+          <div class="card-art" aria-hidden="true">
+            <img src="../assets/adults.svg" alt="" width="192" height="192" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="format-card" data-reveal data-delay="1">
+          <h3 class="display">Дресс-код</h3>
+          <p>Будем рады, если вы поддержите цветовую палитру нашего праздника при выборе образа</p>
+          <ul class="palette" aria-label="Палитра дресс-кода">
+            <li style="--swatch:#0d5942"><span class="sr-only">Тёмно-зелёный</span></li>
+            <li style="--swatch:#6e273d"><span class="sr-only">Бордовый</span></li>
+            <li style="--swatch:#dca1a7"><span class="sr-only">Пыльно-розовый</span></li>
+            <li style="--swatch:#c3a565"><span class="sr-only">Золотистый</span></li>
+            <li style="--swatch:#143151"><span class="sr-only">Тёмно-синий</span></li>
+            <li style="--swatch:#000000"><span class="sr-only">Чёрный</span></li>
+          </ul>
+          <div class="card-art" aria-hidden="true">
+            <img src="../assets/dress.svg" alt="" width="192" height="192" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="format-card" data-reveal data-delay="2">
+          <h3 class="display">Алкоголь и автомобиль</h3>
+          <p>Просим заранее позаботиться о дороге домой и не садиться за руль после употребления алкоголя</p>
+          <div class="card-art" aria-hidden="true">
+            <img src="../assets/ride.svg" alt="" width="192" height="192" loading="lazy" decoding="async">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="details layout split-grid" aria-labelledby="details-title">
+      <div class="details-intro" data-reveal>
+        <h2 class="section-title" id="details-title" lang="en">Coming soon...</h2>
+        <p>Скоро здесь появится информация о событии</p>
+      </div>
+      <div class="detail-list">
+        <article class="detail" data-reveal>
+          <h3 class="display">Программа</h3>
+          <p class="detail-preview" aria-hidden="true">16:00 — Сбор гостей<br>Встречаем гостей, приветственные напитки и лёгкое общение...</p>
+        </article>
+        <article class="detail" data-reveal data-delay="1">
+          <h3 class="display">Меню</h3>
+          <p class="detail-preview" aria-hidden="true">Просим заранее позаботиться о дороге домой<br>и не садиться за руль после употребления алкоголя</p>
+        </article>
+        <article class="detail" data-reveal data-delay="2">
+          <h3 class="display">Алкоголь</h3>
+          <p class="detail-preview" aria-hidden="true">Просим заранее позаботиться о дороге домой<br>и не садиться за руль после употребления алкоголя</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="music" hidden>
+    <audio id="wedding-music" preload="none" loop></audio>
+    <p class="music-status" role="status" aria-live="polite"></p>
+    <button class="music-button" type="button" aria-label="Включить музыку" aria-controls="wedding-music" aria-pressed="false">
+      <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="music-glyph" aria-hidden="true"></span>
+    </button>
+  </div>
+</body>
+</html>
